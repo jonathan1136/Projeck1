@@ -1,0 +1,632 @@
+@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Kanit:wght@300;400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  color: rgb(255, 255, 255);
+}
+
+body {
+  font-family: 'Kanit', sans-serif;
+  color: white;
+  background-color: cornsilk;
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+h1, h2, h3 {
+  font-family: 'Kanit', sans-serif;
+  letter-spacing: 0.02em;
+  color: rgb(255, 255, 255);
+}
+
+.logo-profile {
+  border-radius: 50%;
+  border: #ff0000;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+.container a:hover{
+  color: red;
+}
+
+.eyebrow {
+  display: inline-block;
+  font-family: 'Chakra Petch', sans-serif;
+  font-size: 0.8rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.btn-primary {
+  color: #070707;
+}
+
+/* NAVBAR */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background-color: rgba(27, 23, 18, 0.92);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid rgba(200, 155, 60, 0.25);
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand img {
+  width: 42px;
+  height: 42px;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.brand-name {
+  font-family: 'Chakra Petch', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #fdfbf7;
+}
+
+.brand-sub {
+  font-size: 0.68rem;
+  color: #c89b3c;
+  letter-spacing: 0.1em;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 34px;
+  color: aliceblue;
+}
+
+.nav-links a {
+  font-family: 'Chakra Petch', sans-serif;
+  font-size: 0.9rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #fdfbf7;
+  position: relative;
+  padding-bottom: 4px;
+  transition: color 0.3s ease;
+}
+.nav-links a:hover{
+  color: red;
+}
+
+
+/* HERO */
+.hero {
+  position: relative;
+  overflow: hidden;
+}
+
+.hero .container {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  padding-top: 90px;
+  padding-bottom: 90px;
+}
+
+.hero-text {
+  flex: 1 1 480px;
+  
+}
+
+.hero-text h1 {
+  font-size: clamp(2.1rem, 4vw, 3.4rem);
+  font-weight: 700;
+  line-height: 1.15;
+  margin-bottom: 20px;
+  color: yellowgreen;
+}
+
+.hero-text h1 span {
+  color: #f80606;
+}
+
+.hero-text p {
+  color: #060606;
+  font-size: 1.05rem;
+  max-width: 480px;
+  margin-bottom: 32px;
+}
+
+.hero-image {
+  flex: 1 1 420px;
+}
+
+.hero-image img {
+  width: 100%;
+  height: auto;
+}
+
+/* FEATURES */
+.section {
+  padding: 80px 0;
+}
+
+.section-head {
+  text-align: center;
+  max-width: 620px;
+  margin: 0 auto 48px;
+  
+}
+
+.section-head h2 {
+  font-size: clamp(1.7rem, 3vw, 2.3rem);
+  margin-bottom: 12px;
+  color: #ff0000;
+}
+
+.section-head p {
+  color: #000000;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 26px;
+}
+
+.feature-card {
+  background-color: #2a241e;
+  border: 1px solid rgba(200, 155, 60, 0.2);
+  border-radius: 12px;
+  padding: 30px 24px;
+  text-align: center;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-6px);
+  border-color: #c89b3c;
+}
+
+.feature-card img {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 18px;
+}
+
+.feature-card h3 {
+  font-size: 1.05rem;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.feature-card p {
+  font-size: 0.9rem;
+  color: #c5c0b8;
+}
+
+/* TESTIMONIALS */
+.testimonial-section {
+  background-color: #000000;
+}
+
+.testimonial-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 26px;
+  justify-content: center;
+}
+
+.testimonial-card {
+  background-color: #1b1712;
+  border: 1px solid rgba(200, 155, 60, 0.18);
+  border-radius: 12px;
+  padding: 28px;
+  flex: 1 1 320px;
+  max-width: 360px;
+}
+
+.testimonial-quote {
+  font-size: 0.95rem;
+  color: #c5c0b8;
+  margin-bottom: 20px;
+  font-style: italic;
+}
+
+.testimonial-person {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.testimonial-person img {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 2px solid #c89b3c;
+}
+
+.testimonial-name {
+  font-family: 'Chakra Petch', sans-serif;
+  font-size: 0.95rem;
+  color: #fdfbf7;
+}
+
+.testimonial-role {
+  font-size: 0.78rem;
+  color: #c89b3c;
+}
+
+/* CTA SECTION */
+.cta-section {
+ 
+  color: #1b1712;
+  text-align: center;
+  padding: 70px 0;
+}
+
+.cta-section h2 {
+  color: #1b1712;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  margin-bottom: 14px;
+}
+
+.cta-section p {
+  color: #2a241e;
+  margin-bottom: 30px;
+}
+
+.cta-section .btn-primary {
+  color: #c89b3c;
+  border-color: #1b1712;
+}
+
+/* FOOTER */
+.site-footer {
+  background-color: #221c16;
+  border-top: 1px solid rgba(200, 155, 60, 0.2);
+  padding: 50px 0 24px;
+}
+
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 32px;
+  margin-bottom: 30px;
+}
+
+.footer-logo {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+}
+
+.footer-brand p {
+  color: #c5c0b8;
+  font-size: 0.88rem;
+  margin-top: 10px;
+  max-width: 280px;
+}
+
+.footer-col h4 {
+  font-family: 'Chakra Petch', sans-serif;
+  font-size: 0.9rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #c89b3c;
+  margin-bottom: 14px;
+}
+
+.footer-col p,
+.footer-col a {
+  font-size: 0.88rem;
+  color: #c5c0b8;
+  display: block;
+  margin-bottom: 8px;
+  transition: color 0.3s ease;
+}
+
+.footer-col a:hover {
+  color: #c89b3c;
+}
+
+.social-links {
+  display: flex;
+  gap: 12px;
+}
+
+.social-links a {
+  width: 38px;
+  height: 38px;
+  border: 1px solid #c89b3c;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Chakra Petch', sans-serif;
+  font-size: 0.8rem;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.social-links a:hover {
+  background-color: #c89b3c;
+  color: #1b1712;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(200, 155, 60, 0.15);
+  padding-top: 18px;
+  text-align: center;
+  font-size: 0.8rem;
+  color: #c5c0b8;
+}
+
+/* PAGE HEADER */
+.page-header {
+  padding: 70px 0 50px;
+  text-align: center;
+  background: linear-gradient(180deg, #221c16, #1b1712);
+  border-bottom: 1px solid rgba(200, 155, 60, 0.2);
+}
+
+.page-header h1 {
+  font-size: clamp(1.9rem, 4vw, 2.6rem);
+  margin-bottom: 12px;
+}
+
+.page-header p {
+  color: #c5c0b8;
+}
+
+/* PRODUCT GRID */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.product-card {
+  background-color: #2a241e;
+  border: 1px solid rgba(200, 155, 60, 0.2);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 30px rgba(0, 0, 0, 0.35);
+}
+
+.product-card img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.product-info {
+  padding: 20px;
+}
+
+.product-info h3 {
+  font-size: 1.05rem;
+  margin-bottom: 6px;
+}
+
+.product-info p {
+  font-size: 0.88rem;
+  color: #c5c0b8;
+  margin-bottom: 14px;
+}
+
+.product-price {
+  font-family: 'Chakra Petch', sans-serif;
+  font-size: 1.15rem;
+  color: #c89b3c;
+}
+
+/* PROMO BANNER */
+.promo-banner {
+  background-color: #c89b3c;
+  color: #1b1712;
+  text-align: center;
+  padding: 26px 24px;
+  border-radius: 12px;
+  margin-top: 60px;
+  font-family: 'Chakra Petch', sans-serif;
+  font-size: 1.1rem;
+  letter-spacing: 0.03em;
+}
+
+.promo-banner span {
+  display: block;
+  font-size: 0.85rem;
+  font-family: 'Kanit', sans-serif;
+  font-weight: 400;
+  margin-top: 6px;
+  letter-spacing: normal;
+}
+
+/* CONTACT PAGE */
+.contact-layout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 50px;
+}
+
+.contact-info {
+  flex: 1 1 320px;
+}
+
+.contact-info-item {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 26px;
+}
+
+.contact-info-item h4 {
+  font-family: 'Chakra Petch', sans-serif;
+  font-size: 1rem;
+  margin-bottom: 4px;
+  color: #fdfbf7;
+}
+
+.contact-info-item p {
+  font-size: 0.9rem;
+  color: #c5c0b8;
+}
+
+.contact-form {
+  flex: 1 1 380px;
+  background-color: #2a241e;
+  border: 1px solid rgba(200, 155, 60, 0.2);
+  border-radius: 12px;
+  padding: 34px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-family: 'Chakra Petch', sans-serif;
+  font-size: 0.82rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #c89b3c;
+  margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 14px;
+  background-color: #1b1712;
+  border: 1px solid rgba(200, 155, 60, 0.35);
+  border-radius: 6px;
+  color: #fdfbf7;
+  font-family: 'Kanit', sans-serif;
+  font-size: 0.95rem;
+  transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #c89b3c;
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.contact-form .btn {
+  width: 100%;
+  text-align: center;
+}
+
+.map-section {
+  margin-top: 60px;
+}
+
+.map-frame {
+  width: 100%;
+  height: 360px;
+  border: 1px solid rgba(200, 155, 60, 0.3);
+  border-radius: 12px;
+  filter: grayscale(0.3) contrast(1.05);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .feature-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero .container {
+    flex-direction: column;
+    text-align: center;
+    padding-top: 60px;
+  }
+
+  .hero-text p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .navbar {
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px 20px;
+  }
+
+  .nav-links {
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-top {
+    flex-direction: column;
+  }
+
+  .section {
+    padding: 56px 0;
+  }
+}
